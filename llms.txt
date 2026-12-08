@@ -1,0 +1,159 @@
+# Mohamed Shafeek
+
+> Senior SharePoint & Microsoft 365 Consultant · GCC · Middle East. SharePoint, Power Platform and Microsoft 365 consultant for digital transformation and business process automation. Freelance and remote, worldwide.
+
+## Who is Mohamed Shafeek?
+Mohamed Shafeek is a senior SharePoint and Microsoft 365 consultant based in the GCC, Middle East. He has worked in SharePoint, Microsoft 365 and the Power Platform since December 2021, at an IT services firm, a Big Four global delivery centre and a multi-company industrial group, and specialises in SharePoint Online, SharePoint Framework (SPFx) development, Power Apps and Power Automate, Microsoft 365 migrations, and Microsoft 365 security and governance.
+
+## Summary
+I own Microsoft 365 platforms end to end: architecture, development, security and governance. As AI writes more code, the scarce skill isn't producing solutions — it's auditing permissions, hardening tenants and catching what generated code gets wrong. That's where I spend most of my attention.
+I started at an IT services firm in December 2021 as a trainee, then spent two years as a software engineer delivering 20+ applications across six concurrent client engagements in the US, UK and Canada. I led an organisation-wide Google Workspace to Microsoft 365 migration, built a C# tenant-to-tenant migration platform, and led a security audit for a Canadian client after a live incident.
+After a short stint as a SharePoint developer, I joined a Big Four global delivery centre, where I led a Risk Management module that used Microsoft Copilot for AI-assisted release analysis and approvals, and built 10+ Power Apps with 50+ workflows.
+Since October 2025 I've been the sole owner of SharePoint, Microsoft 365 and the Power Platform across a five-company industrial group in the GCC. In twelve months I delivered seven production systems across six business functions, approved at Chief Officer and Director level — including a contract platform that turned days of work into minutes.
+I also build bilingual Arabic/English enterprise applications with right-to-left document generation.
+
+## Quick answers
+### Who is Mohamed Shafeek?
+Mohamed Shafeek is a senior SharePoint and Microsoft 365 consultant based in the GCC, Middle East. He has worked in SharePoint, Microsoft 365 and the Power Platform since December 2021, at an IT services firm, a Big Four global delivery centre and a multi-company industrial group, and specialises in SharePoint Online, SharePoint Framework (SPFx) development, Power Apps and Power Automate, Microsoft 365 migrations, and Microsoft 365 security and governance.
+
+### What does Mohamed Shafeek specialise in?
+SharePoint Online architecture and administration, custom SharePoint Framework (SPFx) development in React and TypeScript, Power Apps and Power Automate solutions, business process automation, SharePoint and Google Workspace migrations to Microsoft 365, and Microsoft 365 security: permission audits, external sharing, Conditional Access and DLP.
+
+### What has he delivered?
+Seven production systems in twelve months for a five-company industrial group, including a contract management platform on SPFx and Azure, a 45,000-document SharePoint migration verified with zero loss, and the retirement of eight InfoPath forms used by 500+ people. Earlier, he worked on a Google Workspace to Microsoft 365 migration for 5,000+ users and built 10+ Power Apps with 50+ Power Automate workflows.
+
+### Which certifications does he hold?
+Microsoft Certified: Power Platform Fundamentals (PL-900), issued by Microsoft in January 2025 and verifiable on Microsoft Learn. PL-400 and PL-600 are in progress.
+
+### Where is he based, and where does he work?
+He is based in the GCC, Middle East, and works remotely with teams in any time zone. He is open to roles in the GCC and Middle East, Singapore and India.
+
+### How do you contact Mohamed Shafeek?
+Through the contact page on this site, or on LinkedIn.
+
+## Quick facts
+- Current role: Information Technology Analyst (SharePoint, Microsoft 365 & Power Platform) at a multi-company industrial group
+- Experience: 5 years in IT (since Dec 2021): 5 years in SharePoint and Microsoft 365, 4+ years in Power Platform (since mid-2022), including a Big Four firm
+- Based in: GCC · Middle East
+- Work authorisation: GCC-based, transferable residence visa
+- Open to: Full-time, contract and remote roles; relocating with family
+- Locations: GCC and Middle East, Singapore, India, remote
+- Languages: English, Tamil
+- Certification: Microsoft Certified: Power Platform Fundamentals (PL-900), January 2025, Credential ID A770868A137CE3D6; PL-400 and PL-600 in progress
+- Microsoft Learn: 8 learning paths (trophies) and 58 modules (badges) completed, including Power Automate, Power Apps, SPFx web parts, Azure Functions and Microsoft 365 Fundamentals
+
+## Roles open to
+- Senior SharePoint Developer
+- SharePoint Online / SPFx Developer
+- Microsoft 365 Consultant
+- Microsoft 365 Architect / Solution Architect
+- Power Platform Developer / Power Apps Developer
+- Power Platform Consultant
+- SharePoint & Microsoft 365 Administrator
+- Modern Workplace / Collaboration Consultant
+- Digital Transformation Consultant
+- Business Process Automation Consultant
+- Workflow Automation / Power Automate Developer
+- Low-code & Automation Architect
+Locations: The GCC and Middle East (UAE, Qatar, Bahrain, Kuwait, Oman and the wider region), Singapore and India (Chennai, Bengaluru, Hyderabad) — or remote, for clients worldwide.
+
+## Skills
+- Digital transformation & automation: Digital transformation, digitalisation of paper and legacy processes, business process automation (BPA), workflow automation, approval automation, document automation, low-code development, process improvement, enterprise integration, AI-assisted automation with Copilot Studio
+- Consulting & freelance services: Microsoft 365 consultant, SharePoint consultant, Power Platform consultant, digital transformation consultant, business process automation consultant, IT consultant, technology consultant, solution architect, freelance and contract work, remote consulting, project-based delivery, fixed-price projects, ongoing support retainers, Microsoft partner subcontracting, staff augmentation, health checks and audits, for SMEs, enterprises and public sector
+- SharePoint: SharePoint Online, SharePoint Framework (SPFx), SharePoint on-premises, SharePoint administration, site architecture, intranet portals, permissions, PnPjs, CSOM, InfoPath migration, SharePoint Designer workflow migration
+- Microsoft 365: Microsoft 365 administration, Microsoft Teams, OneDrive, Exchange Online, Microsoft Graph API, tenant governance, Microsoft 365 migration, tenant-to-tenant migration
+- Power Platform: Power Apps (canvas and model-driven), Power Automate, Power BI, Dataverse, Copilot Studio, Power Platform governance, Dynamics 365 Finance & Operations integration
+- Azure: Azure Functions, Azure SQL, Azure Key Vault, Microsoft Entra ID (Azure AD), Azure-to-on-premises connectivity, REST APIs
+- Security & compliance: Conditional Access, data loss prevention (DLP), permission audits, external sharing governance, Microsoft Purview, data-residency compliance
+- Development: React, TypeScript, JavaScript, C#, .NET, Node.js, PowerShell, PnP PowerShell, Git
+- Migration tools: ShareGate, AvePoint, Cloudiway, Microsoft Migration Manager, Google Workspace to Microsoft 365
+- AI: Microsoft Copilot, Copilot Studio, AI-assisted workflows
+- Delivery: Requirements gathering, solution architecture, UAT, Agile/Scrum, change management, pre-sales estimation, technical documentation, stakeholder management
+
+## Experience
+- Oct 2025 – now: Information Technology Analyst, Five-company industrial group, GCC. Sole owner of SharePoint, M365 and Power Platform across five group companies. 7 production systems in 12 months: contract platform, internal audit, CAPEX, InfoPath retirement, 45,000-document migration, D365 F&O integration, permission audit framework.
+- Sep 2024 – Jul 2025: O365 Developer, Software Engineer, Big Four global delivery centre. Led the Risk Management module with Microsoft Copilot; 10+ Power Apps and 50+ Power Automate workflows; M365 security hardening.
+- Jul 2024 – Sep 2024: SharePoint Developer, IT services company. SPFx web parts, Power Apps and Power Automate, REST and Microsoft Graph integration.
+- Jun 2022 – Jun 2024: Software Engineer, IT services firm. 20+ apps across 6+ client engagements; Google Workspace to M365 migration; C# tenant-to-tenant platform; Canada security audit; pre-sales.
+- Dec 2021 – May 2022: Trainee Software Engineer, IT services firm. React and Node.js web apps; SharePoint migrations with Cloudiway and AvePoint.
+
+## Pages
+- [hire](https://mohamedshafeekbasheer.github.io/Portfolio/hire/)
+- [work](https://mohamedshafeekbasheer.github.io/Portfolio/work/)
+- [notes](https://mohamedshafeekbasheer.github.io/Portfolio/notes/)
+- [services](https://mohamedshafeekbasheer.github.io/Portfolio/services/)
+- [about](https://mohamedshafeekbasheer.github.io/Portfolio/about/)
+- [contact](https://mohamedshafeekbasheer.github.io/Portfolio/contact/)
+- [CV (PDF)](https://mohamedshafeekbasheer.github.io/Portfolio/cv/Mohamed-Shafeek-CV-SharePoint-Microsoft-365.pdf)
+
+## Consulting services
+- [Business process automation consultant for Microsoft 365](https://mohamedshafeekbasheer.github.io/Portfolio/services/business-process-automation/): Business process automation on Microsoft 365: approvals, forms, documents and finance workflows built with Power Automate, Power Apps and SharePoint. Also covers: Business process automation consultant, Workflow automation consultant, Process automation specialist, Approval workflow automation, Document automation, Finance process automation, Invoice automation, ERP integration consultant, Low-code automation developer, Power Automate consultant, Paperless office and digitalisation, Robotic process automation (RPA) alternative on Microsoft 365, Intelligent automation with Copilot Studio, Automation for SMEs and enterprises.
+- [Power Platform consultant: Power Automate, Power Apps and Copilot Studio](https://mohamedshafeekbasheer.github.io/Portfolio/services/power-platform-consultant/): Power Platform consultant and developer: Power Apps, Power Automate, Dataverse, Power BI and Copilot Studio, with governance built in. Remote, worldwide. Also covers: Power Platform consultant, Power Platform developer, Power Apps developer, Power Automate developer, Power Automate expert, Dataverse developer, Power BI consultant, Copilot Studio developer, Low-code consultant, Power Platform architect, Power Platform governance and CoE, Microsoft Power Platform freelancer, Model-driven app developer, Canvas app developer.
+- [SharePoint consultant and SharePoint Framework (SPFx) developer](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-consultant/): SharePoint consultant and SPFx developer: intranets, document management, migrations, permissions and custom web parts on SharePoint Online. Remote, worldwide. Also covers: SharePoint consultant, SharePoint developer, SharePoint Online consultant, SPFx developer, SharePoint Framework developer, SharePoint architect, SharePoint intranet consultant, SharePoint migration consultant, SharePoint administrator, Document management consultant, SharePoint permissions audit, InfoPath migration, SharePoint Designer workflow migration, Microsoft 365 intranet.
+- [Digital transformation consultant for Microsoft 365 and the Power Platform](https://mohamedshafeekbasheer.github.io/Portfolio/services/digital-transformation-consultant/): Digital transformation consultant: replace paper, email and spreadsheet processes with secure Microsoft 365, SharePoint, Power Platform and Azure systems. Also covers: Digital transformation consultant, Digitalisation consultant, Digital workplace consultant, Modern workplace consultant, Microsoft 365 consultant, Microsoft 365 architect, IT consultant, Technology consultant, Business systems consultant, Process improvement consultant, Microsoft 365 Copilot readiness, Paperless office consultant, Change and adoption, Remote Microsoft consultant.
+- [SharePoint and Microsoft 365 migration specialist](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-migration/): SharePoint migration specialist: file shares, Google Workspace, SharePoint on-premises and tenant-to-tenant moves to SharePoint Online, verified file by file. Also covers: SharePoint migration specialist, SharePoint migration consultant, SharePoint Online migration, File share to SharePoint migration, Google Workspace to Microsoft 365 migration, Google Drive to SharePoint migration, Tenant-to-tenant migration, SharePoint on-premises to Online, SharePoint 2013 / 2016 / 2019 migration, ShareGate migration, AvePoint migration, Microsoft 365 migration consultant, Document migration, Data migration validation.
+- [SharePoint Framework (SPFx) developer for custom SharePoint solutions](https://mohamedshafeekbasheer.github.io/Portfolio/services/spfx-development/): SharePoint Framework (SPFx) developer: custom web parts, extensions and full applications in React and TypeScript, connected to Microsoft Graph and Azure. Also covers: SPFx developer, SharePoint Framework developer, SharePoint developer, Custom SharePoint web parts, SharePoint React developer, SharePoint TypeScript developer, Microsoft Graph integration, PnPjs, Fluent UI, SharePoint extensions, InfoPath replacement, SharePoint application development, SharePoint Online developer, Freelance SPFx developer.
+- [SharePoint governance and Microsoft 365 security consultant](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-governance-security/): SharePoint and Microsoft 365 governance and security: permission audits, external sharing control, Conditional Access, DLP and Copilot readiness. Also covers: SharePoint governance consultant, SharePoint security consultant, SharePoint permissions audit, Microsoft 365 security consultant, External sharing review, Conditional Access, Data loss prevention (DLP), Microsoft Purview, Sensitivity labels, Microsoft 365 Copilot readiness, Oversharing review, SharePoint information governance, Microsoft 365 tenant hardening, SharePoint administration.
+- [SharePoint and Power Platform consultant for companies in the UAE](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-consultant-uae/): SharePoint, Power Platform and Microsoft 365 consultant for companies in the UAE: automation, intranets, migrations and security. Dubai, Abu Dhabi, remote. Also covers: SharePoint consultant UAE, SharePoint consultant Dubai, SharePoint developer Abu Dhabi, Power Platform consultant UAE, Power Automate consultant Dubai, Power Apps developer UAE, Microsoft 365 consultant Dubai, Digital transformation consultant UAE, Business process automation UAE, SharePoint intranet Arabic, Microsoft 365 migration UAE, Copilot readiness UAE.
+- [SharePoint and Power Platform consultant for companies in Qatar](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-consultant-qatar/): SharePoint, Power Platform and Microsoft 365 consultant for companies in Qatar: process automation, intranets, migrations and tenant security. Doha and remote. Also covers: SharePoint consultant Qatar, SharePoint consultant Doha, SharePoint developer Qatar, Power Platform consultant Qatar, Power Automate consultant Doha, Power Apps developer Qatar, Microsoft 365 consultant Qatar, Digital transformation consultant Qatar, Business process automation Qatar, Document management Qatar, InfoPath migration Qatar, Microsoft 365 security Qatar.
+- [SharePoint and Power Platform consultant for the GCC and Middle East](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-consultant-gcc/): SharePoint, Power Platform and Microsoft 365 consultant for companies in Bahrain, Kuwait, Oman and the wider Middle East. Remote, in your working hours. Also covers: SharePoint consultant GCC, SharePoint consultant Middle East, SharePoint consultant Bahrain, SharePoint consultant Kuwait, SharePoint consultant Oman, Power Platform consultant Middle East, Power Automate consultant GCC, Microsoft 365 consultant Middle East, Digital transformation consultant GCC, Business process automation Middle East, Arabic SharePoint intranet, Microsoft 365 migration GCC.
+- [SharePoint and Power Platform consultant for companies in Singapore](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-consultant-singapore/): Remote SharePoint, Power Platform and Microsoft 365 consultant for companies in Singapore and Southeast Asia: automation, intranets, migrations, security. Also covers: SharePoint consultant Singapore, SharePoint developer Singapore, Power Platform consultant Singapore, Power Automate consultant Singapore, Power Apps developer Singapore, Microsoft 365 consultant Singapore, Digital transformation consultant Singapore, Business process automation Singapore, SPFx developer Southeast Asia, Remote SharePoint consultant Asia.
+- [SharePoint and Power Platform consultant for companies in India](https://mohamedshafeekbasheer.github.io/Portfolio/services/sharepoint-consultant-india/): SharePoint, Power Platform and Microsoft 365 consultant for companies and IT firms in India: SPFx, Power Apps, Power Automate, migrations and governance. Also covers: SharePoint consultant India, SharePoint developer India, SPFx developer India, Power Platform consultant India, Power Automate consultant India, Power Apps developer India, Microsoft 365 consultant India, SharePoint consultant Bangalore, SharePoint consultant Chennai, SharePoint migration India, Freelance SharePoint developer India.
+- [Remote SharePoint and Power Platform consultant for the UK, Europe and North America](https://mohamedshafeekbasheer.github.io/Portfolio/services/remote-sharepoint-consultant/): Remote SharePoint, Power Platform and Microsoft 365 consultant for companies in the UK, Europe, the US and Canada. Overlapping hours and written handovers. Also covers: Remote SharePoint consultant, Remote SharePoint developer, Freelance SharePoint consultant, Freelance Power Platform consultant, SharePoint consultant UK, SharePoint consultant London, SharePoint consultant Europe, SharePoint consultant USA, SharePoint consultant Canada, Remote Power Automate developer, Remote Microsoft 365 consultant, Contract SPFx developer.
+
+## Case studies
+- [A contract platform that turned days of work into minutes](https://mohamedshafeekbasheer.github.io/Portfolio/work/contract-management-platform/): An end-to-end contract management platform: SPFx front end, Azure Functions reading live sales data from the internal data warehouse, Key Vault, Entra ID and DocuSign e-signature — built on systems the company already owned.
+- [Retiring InfoPath: 8 forms rebuilt for 500+ users](https://mohamedshafeekbasheer.github.io/Portfolio/work/infopath-to-spfx-modernisation/): Eight legacy InfoPath forms rebuilt into production SharePoint ahead of Microsoft's retirement deadline, used by 500+ people across 15 departments.
+- [An internal audit platform, from requirements to production](https://mohamedshafeekbasheer.github.io/Portfolio/work/internal-audit-observation-platform/): A platform for raising, tracking and closing internal audit observations, with tiered reminders, overdue escalation and structured export — delivered from requirements to production and still owned after go-live.
+- [Rebuilding a failed CAPEX approval workflow](https://mohamedshafeekbasheer.github.io/Portfolio/work/finance-capex-approval-system/): Finance's CAPEX request system rebuilt on modern SharePoint with a multi-tier approval hierarchy, replacing a SharePoint Designer workflow that had failed.
+- [45,000 documents migrated, with verified zero loss](https://mohamedshafeekbasheer.github.io/Portfolio/work/group-document-migration/): A group-wide migration of 45,000+ documents (~60 GB) across several legal entities, reorganised and reconciled file by file.
+- [Automating vendor invoice posting into Dynamics 365](https://mohamedshafeekbasheer.github.io/Portfolio/work/dynamics-365-invoice-integration/): A Power Platform integration that posts vendor invoices into Dynamics 365 Finance & Operations, with duplicate prevention, retry logic and error alerts in Teams.
+- [A permission audit framework and tenant hardening](https://mohamedshafeekbasheer.github.io/Portfolio/work/permission-audit-and-security-hardening/): A PowerShell/CSOM framework for auditing SharePoint permissions across several companies on one tenant, alongside Conditional Access and DLP hardening of the Microsoft 365 tenant.
+- [Closing an external sharing leak in SharePoint Online](https://mohamedshafeekbasheer.github.io/Portfolio/work/sharepoint-external-sharing-breach/): After a live security incident, I audited the client's Microsoft 365 tenant, removed every unauthorised external share across SharePoint and OneDrive, and tightened governance so it couldn't happen again.
+- [Moving 5,000 people from Google Workspace to Microsoft 365](https://mohamedshafeekbasheer.github.io/Portfolio/work/google-workspace-to-microsoft-365-migration/): Drive, Shared Drives, Sites, Gmail and Groups — the whole Google workplace moved to Microsoft 365 inside six months, with a tracking app so everyone could see where each workload stood.
+- [A C# platform for automated tenant-to-tenant migration](https://mohamedshafeekbasheer.github.io/Portfolio/work/tenant-to-tenant-migration-platform/): An internal C# console platform that automates Microsoft 365 tenant-to-tenant data migration through Google Cloud and Microsoft service-account APIs.
+- [A Copilot-assisted risk management module](https://mohamedshafeekbasheer.github.io/Portfolio/work/enterprise-risk-and-workflow-apps/): I led the Risk Management module, using Microsoft Copilot for AI-assisted release analysis and approval orchestration, alongside 10+ Power Apps and 50+ Power Automate workflows for internal operations.
+- [Stabilising 14 SharePoint on-premises business apps](https://mohamedshafeekbasheer.github.io/Portfolio/work/sharepoint-on-prem-app-modernisation/): Expense, accident-report and approval apps on an ageing SharePoint farm were creating duplicate records every day. I found the race conditions, fixed 50+ broken workflows and rebuilt the Accident Report app from scratch.
+- [20+ applications across six client engagements](https://mohamedshafeekbasheer.github.io/Portfolio/work/client-application-suite/): Incident reporting, expense, leave and credit trackers, real-time web parts and a training management system — 20+ applications across six client engagements running at once.
+- [World-clock and weather web parts for an intranet](https://mohamedshafeekbasheer.github.io/Portfolio/work/intranet-world-clock-and-weather-web-parts/): Custom SPFx web parts — a multi-timezone world clock and calendar, and a live regional weather panel — for a modern SharePoint intranet serving staff across several countries.
+- [An internal AI assistant on Azure OpenAI and SharePoint](https://mohamedshafeekbasheer.github.io/Portfolio/work/genai-internal-assistant/): A GenAI assistant that searches SharePoint content and handles routine requests for several departments, built with Azure OpenAI, Copilot APIs and an SPFx front end.
+
+## Notes
+- [Where Microsoft Teams files really live](https://mohamedshafeekbasheer.github.io/Portfolio/notes/where-teams-files-are-stored/): Files in a Teams channel are stored in SharePoint, and files shared in a chat are stored in OneDrive. Knowing that explains how to recover them, find them and control who sees them.
+- [Search SharePoint like an admin](https://mohamedshafeekbasheer.github.io/Portfolio/notes/sharepoint-search-tricks/): SharePoint search understands more than plain words. Four small tricks, file type, author, exact phrases and NOT, turn "I can't find it" into a ten-second search.
+- [Proving zero loss in a SharePoint migration](https://mohamedshafeekbasheer.github.io/Portfolio/notes/proving-zero-loss-in-a-sharepoint-migration/): Copying 45,000 documents is the easy part of a migration. Proving that nothing was lost is the part that matters. The reconciliation method I use, step by step.
+- [Freelance SharePoint consultant or Microsoft partner?](https://mohamedshafeekbasheer.github.io/Portfolio/notes/freelance-sharepoint-consultant-or-microsoft-partner/): An honest comparison of hiring an independent SharePoint or Power Platform consultant versus a Microsoft partner firm, with the questions that decide it.
+- [External sharing in SharePoint: tenant vs site](https://mohamedshafeekbasheer.github.io/Portfolio/notes/sharepoint-external-sharing-tenant-vs-site/): External sharing has two levels in SharePoint. The tenant setting is the ceiling; each site can match it or be stricter, never more open. How to set both sensibly, and a five-minute check worth doing today.
+- [Your first Power Automate approval flow](https://mohamedshafeekbasheer.github.io/Portfolio/notes/power-automate-document-approval-flow/): A four-step flow that asks for approval whenever a document is added to a SharePoint library, records the decision, and tells the person who uploaded it. Built in about fifteen minutes.
+- [Retiring InfoPath: what worked for 8 forms](https://mohamedshafeekbasheer.github.io/Portfolio/notes/retiring-infopath-what-worked/): Eight InfoPath forms, 500+ users and 15 departments moved to modern SharePoint before the deadline. The approach that worked, and the first step anyone still on InfoPath should take this week.
+- [When a spreadsheet should be a Microsoft List](https://mohamedshafeekbasheer.github.io/Portfolio/notes/microsoft-lists-vs-spreadsheet/): If a shared spreadsheet is used to track requests, assets or issues, it probably wants to be a Microsoft List. What you gain, how to move, and when Excel is still the better tool.
+- [Edit together in SharePoint, don't check out](https://mohamedshafeekbasheer.github.io/Portfolio/notes/co-authoring-in-sharepoint/): Several people can edit the same Word, Excel or PowerPoint file at the same time when it lives in SharePoint or Teams. When co-authoring doesn't work, the cause is usually one of four settings or habits.
+- [SharePoint permissions without the mess](https://mohamedshafeekbasheer.github.io/Portfolio/notes/sharepoint-permissions-owners-members-visitors/): Every SharePoint site has three groups, Owners, Members and Visitors. Using only those groups keeps access understandable for years. Here is how, and what to do when a few files need to be different.
+- [From days to minutes: a contract platform on SPFx](https://mohamedshafeekbasheer.github.io/Portfolio/notes/contract-platform-on-spfx-and-azure/): How a contract process that took several days became a few minutes, using SPFx, Azure Functions, Key Vault and DocuSign on systems the company already owned, and the network problem nobody planned for.
+- [The SharePoint sharing links, explained](https://mohamedshafeekbasheer.github.io/Portfolio/notes/sharepoint-sharing-links-explained/): Every time you share a file from SharePoint or OneDrive you pick who the link works for. Here is what each option really means, and which one to use.
+- [Folders or columns? Organising a SharePoint library](https://mohamedshafeekbasheer.github.io/Portfolio/notes/folders-vs-columns-in-sharepoint/): Deep folder trees are the most common problem in SharePoint libraries. Columns and views do the same job better, and you can switch one library at a time.
+- [Team site or communication site? How to choose in 30 seconds](https://mohamedshafeekbasheer.github.io/Portfolio/notes/team-site-or-communication-site/): The first decision when you create a SharePoint site, and the one people most often get wrong. One question settles it.
+- [Three Microsoft 365 roadmap items SharePoint admins should notice](https://mohamedshafeekbasheer.github.io/Portfolio/notes/microsoft-365-roadmap-what-admins-should-notice/): Default library labels for files already in SharePoint, SharePoint News cross-posted to Engage, and Python steps in Copilot Studio — what each means if you run a tenant.
+- [Deleted or overwrote a file in SharePoint? How to get it back](https://mohamedshafeekbasheer.github.io/Portfolio/notes/get-back-a-deleted-or-overwritten-file-in-sharepoint/): Two built-in features recover almost every "I've lost my file" moment, and you don't need IT for either of them.
+- [Your first SharePoint admin report with PnP PowerShell](https://mohamedshafeekbasheer.github.io/Portfolio/notes/first-sharepoint-admin-report-pnp-powershell/): A beginner-friendly script that lists every SharePoint site with its template, sharing setting and storage — and the two things that trip people up when they first run it.
+
+## Contact
+- Email: basheermohamedshafeek@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mdshafeek
+- GitHub: https://github.com/MohamedShafeekBasheer
+- Microsoft Learn: https://learn.microsoft.com/en-us/users/mohamedshafeek/
+- Website: https://mohamedshafeekbasheer.github.io/Portfolio/
+
+## Microsoft Learn training
+8 learning paths and 58 modules completed (December 2026). Profile: https://learn.microsoft.com/en-us/users/mohamedshafeek/
+- Automate a business process using Power Automate
+- Create and manage canvas apps with Power Apps
+- AZ-204: Implement Azure Functions
+- Extend Microsoft 365 – Fundamental
+- MS-900 Microsoft 365 Fundamentals: Describe Microsoft 365 apps and services
+- MS-900 Microsoft 365 Fundamentals: Describe Microsoft 365 security and compliance capabilities
+- MS-900 Microsoft 365 Fundamentals: Describe Microsoft 365 pricing, licensing, and support
+- Use the Microsoft service adoption framework to drive adoption in your enterprise
+
+## Certification
+- Microsoft Certified: Power Platform Fundamentals (PL-900), issued by Microsoft on 2025-01-04. Credential ID A770868A137CE3D6. Verify: https://learn.microsoft.com/en-us/users/mohamedshafeek/credentials/a770868a137ce3d6
